@@ -1,0 +1,188 @@
+﻿<!doctype html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+
+  <title>Sorrento by the sea</title>
+  
+  <meta name="author" content=" Terence Lee terence.lee9@studytafensw.edu.au Mobile:0412345688   ">
+ 
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="stylesheet" href="sorrento.css">
+
+
+  <script>
+    function addEmailToFile() {
+        var pemail = document.getElementById("emailInput").value;
+        // alert(pemail);
+        if (pemail == "") exit;
+
+        if (localStorage.getItem("emaillist") === null) {
+          //var retrievedData = localStorage.getItem("emaillist");
+          // yourItem does not exist
+          var emaillist = [pemail];
+          localStorage.setItem("emaillist", JSON.stringify(emaillist));
+        } else {
+          // REtrieve existing data
+          var retrievedData = localStorage.getItem("emaillist");
+          var emaillist = JSON.parse(retrievedData);
+          // Add new data
+          var newemaillist = pemail;
+          emaillist.push(newemaillist);
+          // Store updated data
+          localStorage.setItem("emaillist", JSON.stringify(emaillist));
+        }
+        alert(
+          "Your email " +
+            pemail +
+            " successfully added.....Keep in touch soon !"
+        );
+      }
+
+  function addBookingToFile() {
+    var pName = document.getElementById("name").value;
+    var pNights = document.getElementById("nights").value;
+    var pDate = document.getElementById("inputDate").value;
+    var pEmail = document.getElementById("email").value;
+    var pMobile = document.getElementById("mobile").value;
+
+    if (pName == "" || pMobile == "" || pNights == "") exit;
+
+    if (localStorage.getItem("bookinglist") === null) {
+      // yourItem does not exist
+      var bookinglist = [
+        {
+          name: pName,
+          email: pEmail,
+          mobile: pMobile,
+          date: pDate,
+          nights: pNights
+        },
+      ];
+      localStorage.setItem("bookinglist", JSON.stringify(bookinglist));
+    } else {
+      // REtrieve existing data
+      var retrievedData = localStorage.getItem("bookinglist");
+      var bookinglist = JSON.parse(retrievedData);
+      // Add new data
+      var newbookinglist = {
+        name: pName,
+        email: pEmail,
+        mobile: pMobile,
+        date: pDate,
+        nights: pNights
+      };
+      bookinglist.push(newbookinglist);
+      // Store updated data
+      localStorage.setItem("bookinglist", JSON.stringify(bookinglist));
+    }
+    alert(
+      pName +
+        ", your booking on " +
+        pDate +
+        " for " +
+        pNights +
+        " nights was successfully requested.....Contact you soon !"
+    );
+  }
+</script>
+</head>
+
+<body>
+  <div class="wrapper">
+    <div class="innerwrapper">
+      <div class="topwrapper">
+        <header>
+          <a href="index.html">
+            <img src="images/sorrento_by_the_sea_logo.jpg" width="960" height="200" alt="sorrento by the sea Logo"></a>
+        </header>
+      
+      <nav>
+        <div class="menutoggle">
+          <div class="icon"></div>
+        </div>
+        <ul class="menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html">The Apartment</a></li>
+          <li><a href="index.html">Bookings</a></li>
+          <li><a href="highlights.html">Local Highlights</a></li>
+          <li><a href="contact.html" id="current">Contact</a></li>
+        </ul>
+      </nav>
+      </div>
+    <main>
+    <div class="content-wrapper">
+
+      <section class="leftinfo">
+        <h1><br><strong>Visit us</strong><br></h1>
+        <p>14 Bowen Rd, Sorrento VIC 3943<br></p>
+        <p>Phone: <a href="tel:0359844499">(03)5984 4499<br><br></a></p>
+    
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4425.619975296762!2d144.74025398894022!3d-38.34004949608558!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad435776c623d51%3A0x707820e7516d9f72!2sSorrento%20Apartments!5e0!3m2!1sen!2sau!4v1680700901507!5m2!1sen!2sau" width="430" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </section>
+
+      <section class="enquiryinfo">
+       <h1><br><strong>Enquiry</strong><br><br></h1>
+       <form>
+        <label for="inputDate">Please select the date</label><br> 
+        <input type="date" id="inputDate" name="inputDate" required><br><br>
+        <label for="nights">Number of Nights </label><br>
+        <input type="text" id="nights" name="nights" required><br><br>
+        <label for="name">Enter your name :</label><br>
+        <input  type="text" id="name" name="name" required><br><br>
+        <label for="email">Enter your email</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+        <label for="mobile">Enter your mobile</label><br>
+        <input type="text" id="mobile" name="mobile" required><br><br>
+        <button class="button-basic" type="submit" onclick="addBookingToFile();">Request</button>
+      </form>
+      </section>
+    </div>
+    </main>
+    <footer>
+      <ul>
+        <li>
+          <form>
+            <input type="email" id="emailInput" name="emailInput" required>
+            <button class="button-basic" type="submit" onclick="addEmailToFile();">Subscribe
+            </button>
+          </form>
+        </li>
+        <li><p>© Sorrento by the sea 2023</p></li>
+        <li><a href="mailto:info@windsurfoz.biz.au">
+        <img src="images/email.png" width="25" height="25" alt="facebook"></a>
+        </li>
+        <li>
+          <a href="https://www.facebook.com/">
+          <img src="images/facebook.png" width="25" height="25" alt="facebook"></a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/">
+          <img src="images/instagram.png" width="25" height="25" alt="facebook"></a>
+        </li>
+        <li>
+          <a href="https://www.twitter.com/">
+          <img src="images/twitter.png" width="25" height="25" alt="instagram"></a>
+        </li>
+        <li>
+          <a href="https://www.youtube.com/">
+          <img src="images/youtube.png" width="25" height="25" alt="youtube"></a>
+        </li>
+      </ul>
+    </footer>
+  </div>
+</div>
+<script>
+const menutoggle = document.querySelector('.menutoggle');
+const menu = document.querySelector('.menu');
+
+menutoggle.addEventListener('click', function() {
+menu.classList.toggle('show'); });
+</script>
+</body>
+</html> 
+
+

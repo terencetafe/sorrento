@@ -1,0 +1,205 @@
+﻿<!doctype html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+
+  <title>Sorrento by the sea</title>
+  
+  <meta name="author" content=" Terence Lee terence.lee9@studytafensw.edu.au Mobile:0412345688   ">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- <link rel="stylesheet" href="sorrento_mobile.css" media="(max-width: 480px)"> -->
+  <link rel="stylesheet" href="sorrento.css">
+  <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">  
+  
+  <script>
+    function changeImage(id,img) 
+    {
+    document.getElementById(id).src = "images/"+img+".jpg";
+    }
+
+    function addEmailToFile() {
+        var pemail = document.getElementById("emailInput").value;
+        // alert(pemail);
+        if (pemail == "") exit;
+
+        if (localStorage.getItem("emaillist") === null) {
+          //var retrievedData = localStorage.getItem("emaillist");
+          // yourItem does not exist
+          var emaillist = [pemail];
+          localStorage.setItem("emaillist", JSON.stringify(emaillist));
+        } else {
+          // REtrieve existing data
+          var retrievedData = localStorage.getItem("emaillist");
+          var emaillist = JSON.parse(retrievedData);
+          // Add new data
+          var newemaillist = pemail;
+          emaillist.push(newemaillist);
+          // Store updated data
+          localStorage.setItem("emaillist", JSON.stringify(emaillist));
+        }
+        alert(
+          "Your email " +
+            pemail +
+            " successfully added.....Keep in touch soon !"
+        );
+      }
+
+  </script>
+
+  </head>
+
+  <body>
+    <div class="wrapper">
+      <div class="innerwrapper">
+        <div class="topwrapper">
+          <header>
+            <a href="index.html">
+              <img src="images/sorrento_by_the_sea_logo.jpg" width="960" height="200" alt="sorrento by the sea Logo"></a>
+          </header>
+        
+        <nav>
+          <div class="menutoggle">
+            <div class="icon"></div>
+          </div>
+          <ul class="menu">
+            <li><a href="index.html" id="current">Home</a></li>
+            <li><a href="index.html">The Apartment</a></li>
+            <li><a href="index.html">Bookings</a></li>
+            <li><a href="highlights.html">Local Highlights</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        </div>
+
+        <main>
+          <a class="weatherwidget-io" href="https://forecast7.com/en/n38d29145d09/mornington-peninsula-shire/" data-label_1="MORNINGTON PENINSULA SHIRE" data-label_2="WEATHER" data-theme="original" data-basecolor="#3f87f3" data-textcolor="#1d0db1" data-highcolor="#e75050" data-lowcolor="#d5e3f7" data-raincolor="#f0f6fe" data-snowcolor="#f3f1f1" >MORNINGTON PENINSULA SHIRE WEATHER</a>
+          <script>
+          !function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src='https://weatherwidget.io/js/widget.min.js';fjs.parentNode.insertBefore(js,fjs);}}(document,'script','weatherwidget-io-js');
+          </script>
+          <div class="container">
+            <img src="images/banner.jpg" width="1170" height="195" alt="coastline">
+          </div>
+          <div class="container-message">
+            <h1>Mornington Peninsula</h1>
+            <p>Breathe in the fresh sea air, sample innovative local cuisine, and soak up the relaxed alfresco lifestyle of the Mornington Peninsula, just an hour from Melbourne. Explore the galleries, spas and cafes in breezy seaside villages, cool off with a day on the beach, or escape to the hinterland for gourmet delights at boutique wineries.</p>
+          </div>
+          <div class="icontent-wrapper">
+            <section class="leftinfo">
+              <img src="images/apartment_front.jpg" width="450" height="300" alt="apartment front" id="apartment" onmouseover="changeImage('apartment','apartment_garden');" onmouseout="changeImage('apartment','apartment_front')">
+             </section>
+            <section class="rightinfo">
+                <h2>You’re welcome to stay</h2>
+                <p>Convenience over comfort, or luxury over location? Everyone has a different idea of the best place to stay. With countless options to choose from, where will you find your bliss this time?<br><br>
+          
+                We have accommodation with accessibility options, and there is no group too big or too small. There are also pet-friendly options available, allowing your much-loved furry friend to tag alongside you when visiting.<br><br>
+          
+                Lead yourself to indulgence, adding extra wonder to that overnight stopover or lengthened stay.</p>
+            </section>
+          </div>
+          <div class="icontent-wrapper">
+            <section class="leftinfo">
+                <h2>Find Out More About</h2>
+                <p>The Mornington Peninsula has long been a favourite destination for coastal holidays and cosy winter escapes. 
+                  Swimming and surf beaches await whilst seaside restaurants and local markets provide an array of places to eat and drink. When the temperature drops, fireside dining and art exhibitions turn up the heat.<br><br>
+          
+                  And there are countless wineries and cellar doors at which you can find your next favourite drop. A new generation of makers is excited to meet you on the Beer, Cider and Spirits Trail.<br><br>  
+          
+                  Less than an hours’ drive from Melbourne, the Mornington Peninsula provides so many reasons to explore more of the things to do, places to go, and sights to see.</p>
+            </section>
+            <section class="rightinfo">
+              <img src="images/back_beach_sorrento.jpg" width="450" height="300" alt="appartment garden" id="beach" onmouseover="changeImage('beach','ocean_beach_2');" onmouseout="changeImage('beach','sorrento_from_jetty')">
+              <!--The other way to flip the image - onmouseover="newImg1(this)" onmouseout="oldImg1(this)" -->
+            </section>
+          </div> 
+          
+          <div class="container-message">
+            <h1>Beachside events</h1>
+            <p>Head to the beach and join in the excitement of the Portsea Swim Classic, one of Australia's largest open water swims, or witness the spectacular displays at the Frankston Sand Sculpting Championship.</p>
+          </div>
+          <div class="container">
+            <img src="images/back_beach.jpg" width="1337" height="395" alt="back beach">
+          </div>
+          
+          <div class="container-message">
+            <h1>Sorrento</h1>
+            <p>It is a beautiful and historic village that has retained much of its heritage in the form of the historic limestone buildings that line the main street. The village offers shopping that is stylish and sophisticated, with more than 60 retail outlets including boutiques, interior design stores, galleries and antique outlets. Naturally, the cafes, restaurants, local produce stores and designer ice cream are superb.<br>The crescent-shaped Sorrento front beach offers a white sand beach and shallow waters making it ideal for swimming and other water activities. Here you will find the Sorrento Pier and the departure point for the popular car and passenger ferry to Queenscliff, as well as fishing trips, seal and dolphin watching excursions, sight-seeing cruises, yacht charters, diving trips, also offers excellent surfing for the experienced.</p>
+          </div>
+          <div class="container">
+            <img src="images/ocean_beach4.jpg" width="1024" height="546" alt="back beach">
+          </div>
+
+          <div class="cwrapper">
+            <h1>Our Happy Customer Review</h1>
+            <h5>Check what they say about  us...</h5>
+    
+            <div class="cards">
+                <div class="card">
+                    <img src="images/1.png" alt="Customer 1">
+                    <p>Staying at Sorrento by the Sea was an absolute dream come true! The luxury apartment had everything we needed for a comfortable and enjoyable stay. The breathtaking views of the ocean were the icing on the cake.</p>
+                    <h2>Sandra Bullock</h2>
+                    <i class="fa fa-quote-left"></i>
+                </div>
+    
+                <div class="card">
+                    <img src="images/2.png" alt="Customer 2">
+                    <p>I can't say enough good things about Sorrento by the Sea. From the beautiful and modern amenities to the convenient location, everything about our stay exceeded our expectations. We especially enjoyed taking long walks on the nearby coastal trails.</p>
+                    <h2>Jjohn Ssmith</h2>
+                    <i class="fa fa-quote-left"></i>
+                </div>
+    
+                <div class="card">
+                    <img src="images/3.png" alt="Customer 3">
+                    <p>Our family had a wonderful time. The apartment was spacious, clean, and well-appointed with all the essentials. The highlight of our stay was definitely swimming with the dolphins, an unforgettable experience that we will always cherish.</p>
+                    <h2>Maria Messy</h2>
+                    <i class="fa fa-quote-left"></i>
+                </div>
+            </div>
+        </div>
+
+        </main>
+        <footer>
+          <ul>
+            <li>
+              <form>
+                <input type="email" id="emailInput" name="emailInput" required>
+                <button class="button-basic" type="submit" onclick="addEmailToFile();">Subscribe
+                </button>
+              </form>
+            </li>
+            <li><p>© Sorrento by the sea 2023</p></li>
+            <li><a href="mailto:info@windsurfoz.biz.au">
+            <img src="images/email.png" width="25" height="25" alt="facebook"></a>
+            </li>
+            <li>
+              <a href="https://www.facebook.com/">
+              <img src="images/facebook.png" width="25" height="25" alt="facebook"></a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/">
+              <img src="images/instagram.png" width="25" height="25" alt="facebook"></a>
+            </li>
+            <li>
+              <a href="https://www.twitter.com/">
+              <img src="images/twitter.png" width="25" height="25" alt="instagram"></a>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/">
+              <img src="images/youtube.png" width="25" height="25" alt="youtube"></a>
+            </li>
+          </ul>
+        </footer>
+      </div>
+    </div>
+    <script>
+      const menutoggle = document.querySelector('.menutoggle');
+      const menu = document.querySelector('.menu');
+  
+      menutoggle.addEventListener('click', function() {
+      menu.classList.toggle('show'); });
+  </script>
+  </body>
+</html>

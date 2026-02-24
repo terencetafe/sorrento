@@ -1,0 +1,265 @@
+﻿<!doctype html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+
+  <title>Sorrento by the sea</title>
+  
+  <meta name="author" content=" Terence Lee terence.lee9@studytafensw.edu.au Mobile:0412345688   ">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- <link rel="stylesheet" href="sorrento_mobile.css" media="(max-width: 480px)"> -->
+  <link rel="stylesheet" href="sorrento.css">
+  <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">  
+
+  <script>
+    function changeImage(id,img) 
+    {
+    document.getElementById(id).src = "images/"+img+".jpg";
+    }
+
+    function addEmailToFile() {
+        var pemail = document.getElementById("emailInput").value;
+        // alert(pemail);
+        if (pemail == "") exit;
+
+        if (localStorage.getItem("emaillist") === null) {
+          //var retrievedData = localStorage.getItem("emaillist");
+          // yourItem does not exist
+          var emaillist = [pemail];
+          localStorage.setItem("emaillist", JSON.stringify(emaillist));
+        } else {
+          // REtrieve existing data
+          var retrievedData = localStorage.getItem("emaillist");
+          var emaillist = JSON.parse(retrievedData);
+          // Add new data
+          var newemaillist = pemail;
+          emaillist.push(newemaillist);
+          // Store updated data
+          localStorage.setItem("emaillist", JSON.stringify(emaillist));
+        }
+        alert(
+          "Your email " +
+            pemail +
+            " successfully added.....Keep in touch soon !"
+        );
+      }
+
+  </script>
+
+  </head>
+
+  <body>
+    <div class="wrapper">
+      <div class="innerwrapper">
+        <div class="topwrapper">
+          <header>
+            <a href="index.html">
+              <img src="images/sorrento_by_the_sea_logo.jpg" width="960" height="200" alt="sorrento by the sea Logo"></a>
+          </header>
+        
+        <nav>
+          <div class="menutoggle">
+            <div class="icon"></div>
+          </div>
+          <ul class="menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html">The Apartment</a></li>
+            <li><a href="index.html">Bookings</a></li>
+            <li><a href="highlights.html" id="current">Local Highlights</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        </div>
+
+        <main>
+          <div class="container">
+            <img src="images/hightlight1.jpg" width="1024" height="455" alt="highlight see and do">
+          </div>
+          <div class="container-message">
+            <h1>Things to do Mornington Peninsula</h1>
+            <p>Looking for a food and drink adventure? Mornington Peninsula wineries, restaurants, breweries and distilleries are must-visits. How about something in the great outdoors? Both land and sea attractions make for an ultimate day out with friends and family. Embark on a treasure hunt and explore one of the many Mornington Peninsula markets. Swing by to play at some of the best golf courses in Victoria. Or if looking to take it easy, Mornington Peninsula hot springs set the perfect backdrop for relaxation and renewal.</p>
+          </div>
+          <div class="icontent-wrapper">
+            <section class="leftinfo"> 
+               <!-- frameborder="0"  -->
+              <iframe width="430" height="315" src="https://www.youtube.com/embed/MS1nRAf-eqM" title="Top Tourism Town. Escape to Sorrento – Boonwurrung Country" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+             </section>
+            <section class="rightinfo">
+                <h2>Top Tourism Town. Escape to Sorrento</h2>
+                <p>Exploring the spectacle that is Sorrento as part of a three-day, two-night itinerary is an experience that leaves plenty of room for relaxation, adventure and fascination. Designed for a couple to enjoy, this itinerary weaves its way through the fabric of Sorrento; its spirit, its attractions and its vibrant community. Find your way to inviting dining settings and lap up luxury at superb seaside accommodation. Spend time soaking in the beauty of the great outdoors on a coastal walk and immerse in an eclectic gallery scene.<br><br>
+          
+                We have accommodation with accessibility options, and there is no group too big or too small. There are also pet-friendly options available, allowing your much-loved furry friend to tag alongside you when visiting.<br><br>
+          
+                Lead yourself to indulgence, adding extra wonder to that overnight stopover or lengthened stay.</p>
+            </section>
+          </div>
+          <div class="icontent-wrapper">
+            <section class="leftinfo">
+                <h2>Blairgowrie Back Beach Mornington Peninsula Victoria</h2>
+                <p>Exploring the Blairgowrie Back Beach during summer unveils some hidden treasures, this one in particular serves as a cliff diving stage and rock pools. Tourist really believe the Mornington Peninsula has the Best Beaches In Victoria and so do the locals<br><br>  
+          
+                  Less than an hours’ drive from Melbourne, the Mornington Peninsula provides so many reasons to explore more of the things to do, places to go, and sights to see.</p>
+            </section>
+            <section class="rightinfo">
+            <!-- frameborder="0"  -->
+              <iframe width="430" height="315" src="https://www.youtube.com/embed/S4aLfvM5ubk" title="YouTube video player"  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </section>
+          </div> 
+          
+          <div class="container-message">
+            <h1>Beach</h1>
+            <p>Head to the beach and join in the excitement of the Portsea Swim Classic, one of Australia's largest open water swims, or witness the spectacular displays at the Frankston Sand Sculpting Championship.</p>
+          </div>
+          <div class="icontent-wrapper">
+            <section class="leftinfo">
+                <h2>Surf Beaches</h2>
+                <p>The surf breaks in and along Western Port Bay in Bass strait have some excellent surf breaks for beginners and more experience surfers too. Test your surf skills at Gunnamatta, Portsea, Sorrento and Rye back beaches, as well as St Andrews, the Pines, and Crunchies point.</p>
+            </section>
+            <section class="rightinfo">
+              <img src="images/beach1.jpg" width="400" height="233" alt="Surf Beaches">
+            </section>
+          </div> 
+          <div class="icontent-wrapper">
+            <section class="leftinfo">
+              <img src="images/beach2.jpg" width="400" height="222" alt="Bay Beaches">
+            </section>
+            <section class="rightinfo">
+              <h2>Bay Beaches</h2>
+              <p>The Mornington Peninsula has some of the most beautiful beaches in Australia. Walk beyond the sandbars into gently lapping waves along the bay beaches from Frankston to Portsea. Highlights for me include Mills beach, South beach, McCrae beach, Tideways and The Cutting.</p>
+            </section>
+          </div>          
+
+          <div class="container-message">
+            <h1>Wineries</h1>
+            <p>Mornington Peninsula wineries are some of the most celebrated in Australia. The region has gained a strong reputation for the cool climate wines of Chardonnay and Pinot Noir, all with a true sense of place. A number of cellar doors also have restaurants to make for a superb wine and dining experience.</p>
+          </div>
+          <div class="icontent-wrapper">
+            <section class="leftinfo">
+                <h2>Montalto</h2>
+                <p>Did you know Montalto was recently awarded the Star Cellar Door on the Mornington Peninsula by Gourmet Traveller Wine Magazine. Operating for over 18 years, the relaxed atmosphere on the deck ordering Pizza whilst overlooking the sculpture garden is just lovely. Or there is a dining room for a fine dining experience</p>
+            </section>
+            <section class="rightinfo">
+              <img src="images/wine1.jpg" width="400" height="247" alt=">Montalto">
+            </section>
+          </div> 
+          <div class="icontent-wrapper">
+            <section class="leftinfo">
+              <img src="images/wine2.jpg" width="400" height="253" alt="Green Olive at Red Hill">
+            </section>
+            <section class="rightinfo">
+              <h2>Green Olive at Red Hill</h2>
+              <p>At Green Olive at Red Hill Winery they grow olives, grapes, herbs and veggies, raise sheep and chooks and turn amazing produce from local farmers into a range of goodies you’ll love. Child friendly too.</p>
+            </section>
+          </div>          
+          
+          <div class="container-message">
+            <h1>Thing to Do</h1>
+            <p>Take your pick of the best or set aside enough time and do the lot. Treat yourself to lunch in award-winning eateries and renowned wineries, dabble in the arts and learn about local history. Need pampering? Indulge in a relaxing thermal spa and then play a round on a magnificent cliff top golf course. Reconnect with nature in pristine national parks, or boost your adrenaline in, on and around the water with a day of surfing, scuba diving or bush walking.</p>
+          </div>
+          <div class="icontent-wrapper">
+            <section class="leftinfo">
+                <h2>Peninsula Hot Springs</h2>
+                <p>The Peninsula Hot springs are Victoria’s first natural hot springs and day spa centre, with lots of different pools to bathe in. The baths get hotter the higher you climb. Other  pools include a cave pool, sauna, steam room, bath house & reflexology walk. Bookings essential.</p>
+            </section>
+            <section class="rightinfo">
+              <img src="images/thingtodo1.jpg" width="400" height="245" alt="Peninsula Hot Springs">
+            </section>
+          </div> 
+          <div class="icontent-wrapper">
+            <section class="leftinfo">
+              <img src="images/thingtodo2.jpg" width="400" height="234" alt="Gunnamatta Trail Rides">
+            </section>
+            <section class="rightinfo">
+              <h2>Gunnamatta Trail Rides</h2>
+              <p>For horse lovers, there are a few different horse trail rides to choose from, including beach or bush trails. Two  of the most popular include The St Andrews Beach Ride or the Truemans bush ride.</p>
+            </section>
+          </div> 
+          <div class="icontent-wrapper">
+            <section class="leftinfo">
+                <h2>Arthurs Seat Eagle</h2>
+                <p>The Mornington Peninsula has some of the most beautiful beaches in Australia. Walk beyond the sandbars into gently lapping waves along the bay beaches from Frankston to Portsea. Highlights for me include Mills beach, South beach, McCrae beach, Tideways and The Cutting.</p>
+            </section>
+            <section class="rightinfo">
+              <img src="images/thingtodo3.jpg" width="400" height="253" alt="Arthurs Seat Eagle">
+            </section>
+          </div>          
+          
+          <div class="container-message">
+            <h1>Walks</h1>
+            <p>There are boardwalks, bridges and steps to make it safer and enjoyable but, while suitable for most ages, the track's grade and surface varies. It comprises some steep gravel sections around Arthurs Seat, undulating grass areas through Greens Bush and coastal cliff sections near Cape Schanck.</p>
+          </div>
+          <div class="icontent-wrapper">
+            <section class="leftinfo">
+                <h2>Bushrangers Bay</h2>
+                <p>This walk has two ways you can access Bushrangers Bay. Named after two escaped convicts, the bay comprises of a sandy beach surrounded by basalt cliffs. This serene location is contrasted by the dark and brooding headlands and wild waves that often crash onto jagged rocks guarding the entrance to the bay. A favourite walk of ours, with some of the best coastal scenery near Melbourne.</p>
+            </section>
+            <section class="rightinfo">
+              <img src="images/walk1.jpg" width="400" height="250" alt="Bushrangers Bay">
+            </section>
+          </div> 
+          <div class="icontent-wrapper">
+            <section class="leftinfo">
+              <img src="images/walk2.jpg" width="400" height="253" alt="Balcombe Estuary">
+            </section>
+            <section class="rightinfo">
+              <h2>Balcombe Estuary</h2>
+              <p>A wooden boardwalk and walking track meanders through bushland from the Esplanade to the Briars Historic homestead. its an easy rambling walk under a thick canopy of ti-tree that alternates between boardwalk and gravel path. There are many side paths that stop at viewing platforms, cross over bridges and pass underneath others. If it’s windy, it’s lovely and protected on the track.</p>
+            </section>
+          </div> 
+          <div class="icontent-wrapper">
+            <section class="leftinfo">
+                <h2>Two Bays Walking Track</h2>
+                <p>The Two Bays Walking Track is one of the longest continuous walking tracks on the Mornington Peninsula. It stretches 26km through a diverse range of Mornington Peninsula landscape. The whole walk can be completed in a day for walking enthusiasts, or split up into multiple smaller walks for those who want to enjoy it in smaller sections</p>
+            </section>
+            <section class="rightinfo">
+              <img src="images/walk3.jpg" width="400" height="229" alt="Two Bays Walking Track">
+            </section>
+          </div>          
+
+        </main>
+        <footer>
+          <ul>
+            <li>
+              <form>
+                <input type="email" id="emailInput" name="emailInput" required>
+                <button class="button-basic" type="submit" onclick="addEmailToFile();">Subscribe
+                </button>
+              </form>
+            </li>
+            <li><p>© Sorrento by the sea 2023</p></li>
+            <li><a href="mailto:info@windsurfoz.biz.au">
+            <img src="images/email.png" width="25" height="25" alt="facebook"></a>
+            </li>
+            <li>
+              <a href="https://www.facebook.com/">
+              <img src="images/facebook.png" width="25" height="25" alt="facebook"></a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/">
+              <img src="images/instagram.png" width="25" height="25" alt="facebook"></a>
+            </li>
+            <li>
+              <a href="https://www.twitter.com/">
+              <img src="images/twitter.png" width="25" height="25" alt="instagram"></a>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/">
+              <img src="images/youtube.png" width="25" height="25" alt="youtube"></a>
+            </li>
+          </ul>
+        </footer>
+      </div>
+    </div>
+    <script>
+      const menutoggle = document.querySelector('.menutoggle');
+      const menu = document.querySelector('.menu');
+  
+      menutoggle.addEventListener('click', function() {
+      menu.classList.toggle('show'); });
+  </script>
+  </body>
+</html>

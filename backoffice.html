@@ -1,0 +1,126 @@
+<!doctype html>
+
+<html lang="en">
+
+
+<head>
+  <meta charset="utf-8">
+
+  <title>Sorrento by the sea</title>
+  
+  <meta name="author" content=" Terence Lee terence.lee9@studytafensw.edu.au Mobile:0412345688   ">
+
+  <link rel="stylesheet" href="sorrento.css">
+ 
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <script>
+    function removeEmail() {
+        if (confirm("Confirm to delete email all !")) {
+          localStorage.removeItem("emaillist");
+          alert('Cleared !') 
+          location.reload();    
+        } 
+    }   
+  </script>
+</head>
+<body>
+  <main>
+    <div class="wrapper">
+      <div class="innerwrapper">
+        <div class="topwrapper">
+          <header>
+            <a href="index.html">
+              <img src="images/sorrento_by_the_sea_logo.jpg" width=100% height=100% alt="sorrento by the sea Logo"></a>
+          </header>
+          <nav>
+            <div class="menutoggle">
+              <div class="icon"></div>
+            </div>
+            <ul class="menu">
+              <li><a href="index.html">HOME</a></li>
+              <li><a href="apartment.html">The Apartment</a></li>
+              <li><a href="Bookings.html">Bookings</a></li>
+              <li><a href="highlights.html">Local Highlights</a></li>
+              <li><a href="contact.html" id="current">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+<!-- <script>
+ var passcode = prompt("Please enter your passcode: ", "");
+ if (passcode != "950323") {
+  window.location.href = "contact.html";
+}
+</script> -->
+
+        <section id="bookingview">
+          <h1>Booking Listing<br><br></h1>
+            <table border='3'>
+              <tr><td><h2>Date of Booking</h2></td><td><h2>No of nights</h2></td><td><h2>Name</h2></td><td><h2>Mobile</h2></td><td><h2>Email</h2></td></tr>
+              <script>
+                // Retrieve
+                var retrievedData = localStorage.getItem("bookinglist");
+                var bookinglist = JSON.parse(retrievedData);
+
+                // List all users
+                for (var i = 0; i < bookinglist.length; i++) {
+                  document.write("<tr><td>"+ bookinglist[i].date+"</td><td>"+bookinglist[i].nights+"</td><td>"+bookinglist[i].name +"</td><td>"+bookinglist[i].mobile +"</td><td>"+bookinglist[i].email+"</td></tr>");
+                  }
+              </script>
+              <p><br><br></p>
+            </table>
+
+<!-- <?php
+
+$myfile = "booking.txt";
+$contents = file_get_contents($myfile);
+$lines = explode("\n",$contents);
+
+for ($i=0; $i < count($lines)-1; $i++) {
+   $fields = explode(" ",$lines[$i]);
+   $printout = "<tr><td>".$fields[0]."</td><td>".$fields[1]."</td><td>".$fields[2]."</td><td>".$fields[3]."</td><td>".$fields[4]."</td></tr>";
+   echo "$printout";
+   }     
+
+?> -->
+          <button class="button-basic" type="submit" onclick="removeBooking()">Clear</button>
+        </section>
+
+        <footer>
+          <ul style="list-style: none">
+            <li>
+              <form>
+                <input type="email" id="emailInput" name="emailInput" placeholder="email news updated" required>
+                <button class="button-basic" type="submit" onclick="addEmailToFile();">Subscribe
+                </button>
+              </form>
+            </li>
+            <li>© Gelos Enterprices 2023</li>
+            <li><a href="mailto:info@windsurfoz.biz.au">
+            <img src="images/email.png" width="30" height="20" alt="facebook"></a>
+            </li>
+            <li>
+              <a href="https://www.facebook.com/">
+              <img src="images/facebook.png" width="20" height="20" alt="facebook"></a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/">
+              <img src="images/instagram.png" width="30" height="30" alt="facebook"></a>
+            </li>
+            <li>
+              <a href="https://www.twitter.com/">
+              <img src="images/twitter.png" width="26" height="20" alt="instagram"></a>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/">
+              <img src="images/youtube.png" width="49" height="20" alt="youtube"></a>
+            </li>
+          </ul>
+        </footer>
+      </div>
+    </div>
+  </main>
+</body>
+</html> 
+
+
